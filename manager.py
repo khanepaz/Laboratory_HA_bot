@@ -22,7 +22,7 @@ from tkinter import ttk, filedialog, messagebox, simpledialog
 FOLDER = os.path.dirname(os.path.abspath(__file__))
 
 DB_PATH = os.path.join(FOLDER, "data.db")
-BOT_PATH = os.path.join(FOLDER, "bot.py")
+BOT_PATH = os.path.join(FOLDER, "main.py")
 TOKEN_PATH = os.path.join(FOLDER, "token.txt")
 ADMIN_PATH = os.path.join(FOLDER, "admin.txt")
 LOG_PATH = os.path.join(FOLDER, "bot.log")
